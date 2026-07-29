@@ -1,0 +1,29 @@
+.navbar{
+  background:#16233A;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 60px;
+}
+
+.logo h2{
+  color:#B8862E;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+  font-weight:500;
+}
+
+.nav-links a:hover{
+  color:#B8862E;
+}
